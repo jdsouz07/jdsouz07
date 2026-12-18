@@ -1,7 +1,7 @@
 <h2 align="center">Noel D'Souza</h2>
 
 <p align="center">
-  CS @ Georgia Tech (AI + Cybersecurity)
+  CS @ Georgia Tech (AI + Theory)
 </p>
 
 <p align="center">
